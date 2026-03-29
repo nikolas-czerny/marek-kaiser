@@ -1,0 +1,11 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="360" rx="32" fill="#111C2B"/>
+<rect x="24" y="24" width="592" height="312" rx="24" fill="#0B1320" stroke="#1C3046"/>
+<text x="54" y="88" fill="#8CFFDA" font-family="Inter, Arial, sans-serif" font-size="26" letter-spacing="3">OSOBNÍ VEDENÍ</text>
+<text x="54" y="154" fill="#F7FBFF" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700">V posilovně</text>
+<text x="54" y="202" fill="#A9B9C9" font-family="Inter, Arial, sans-serif" font-size="28">Na workout hřišti</text>
+<text x="54" y="250" fill="#A9B9C9" font-family="Inter, Arial, sans-serif" font-size="28">I u tebe doma</text>
+<circle cx="522" cy="162" r="60" stroke="#4AA9FF" stroke-width="18"/>
+<path d="M480 238H564" stroke="#8CFFDA" stroke-width="18" stroke-linecap="round"/>
+<path d="M522 102V222" stroke="#4AA9FF" stroke-width="18" stroke-linecap="round"/>
+</svg>

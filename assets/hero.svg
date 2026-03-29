@@ -1,0 +1,25 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="1400" rx="48" fill="#0E1521"/>
+<circle cx="970" cy="180" r="260" fill="#4AA9FF" fill-opacity="0.12"/>
+<circle cx="220" cy="1160" r="320" fill="#8CFFDA" fill-opacity="0.09"/>
+<path d="M160 280C160 213.726 213.726 160 280 160H920C986.274 160 1040 213.726 1040 280V1120C1040 1186.27 986.274 1240 920 1240H280C213.726 1240 160 1186.27 160 1120V280Z" stroke="url(#g1)" stroke-opacity="0.45" stroke-width="2"/>
+<rect x="230" y="246" width="740" height="908" rx="36" fill="#121C2A" stroke="rgba(255,255,255,0.08)"/>
+<g opacity="0.9">
+<circle cx="600" cy="448" r="98" fill="#4AA9FF" fill-opacity="0.14"/>
+<circle cx="600" cy="430" r="68" stroke="#7BC3FF" stroke-width="18"/>
+<path d="M430 760C430 659.485 511.485 578 612 578C712.515 578 794 659.485 794 760V800H430V760Z" fill="#1C2B40" stroke="#7BC3FF" stroke-width="18"/>
+<rect x="368" y="790" width="464" height="120" rx="48" fill="#0F1724" stroke="#7BC3FF" stroke-width="18"/>
+<rect x="318" y="850" width="150" height="56" rx="28" fill="#0F1724" stroke="#8CFFDA" stroke-width="10"/>
+<rect x="732" y="850" width="150" height="56" rx="28" fill="#0F1724" stroke="#8CFFDA" stroke-width="10"/>
+<rect x="498" y="912" width="204" height="178" rx="42" fill="#0F1724" stroke="#8CFFDA" stroke-width="18"/>
+</g>
+<text x="236" y="112" fill="#8DB8D8" font-family="Inter, Arial, sans-serif" font-size="34" letter-spacing="7">MAREK KAISER</text>
+<text x="236" y="1260" fill="#A7B8C9" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700">Osobní fitness trenér • Praha 9</text>
+<text x="236" y="1312" fill="#6F8396" font-family="Inter, Arial, sans-serif" font-size="26">Silnější tělo • Lepší kondice • Méně bolesti zad</text>
+<defs>
+<linearGradient id="g1" x1="160" y1="160" x2="1040" y2="1240" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4AA9FF"/>
+<stop offset="1" stop-color="#8CFFDA"/>
+</linearGradient>
+</defs>
+</svg>
